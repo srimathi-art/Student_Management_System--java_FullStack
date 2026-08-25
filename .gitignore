@@ -1,0 +1,51 @@
+# =========================================================
+# Smart Attendance & Academic Analytics System
+# Root .gitignore - covers backend (Java/Maven) and
+# frontend (Node/Vite)
+# =========================================================
+
+# ---------- Java / Maven (backend) ----------
+backend/target/
+backend/.mvn/
+!backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+!maven-wrapper.jar
+
+# ---------- Node / Vite (frontend) ----------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+
+# ---------- Environment / secrets ----------
+.env
+.env.local
+.env.*.local
+**/application-local.properties
+
+# ---------- IDE files ----------
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+*.launch
+.factorypath
+bin/
+
+# ---------- OS files ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Logs ----------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---------- Build/output artifacts ----------
+build/
+out/
